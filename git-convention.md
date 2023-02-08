@@ -6,6 +6,6 @@
 - chore: 프로젝트 환경설정 변경, 빌드 구성 변경 등에 사용되며 프로덕션 코드는 변경되지 않는다.
 - layout:
 - res: 사진 추가 등
-- design: seletor 등 추가함
+- design: seletor 등 추가, 액티비티 ui 구성
 - create: 빈 파일 생성
 - rename: 파일의 단순 이름 변경
