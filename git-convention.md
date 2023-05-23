@@ -4,7 +4,8 @@
 
 - feat: 새로운 기능
 - fix: 버그 수정
-- docs: README, gitignore, 주석 수정
+- docs: README, gitignore
+- comment: 주석 수정
 - refactor: 코드 리팩터링
 - style: 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우, 변수명 변경
 - test: 테스트 코드가 추가되거나 리팩터링 시 사용하며 프로덕션 코드는 변경되지 않는다.
